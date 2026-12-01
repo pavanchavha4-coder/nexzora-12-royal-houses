@@ -51,30 +51,94 @@ header{padding:10px 12px;border:1px solid #79502d;border-radius:18px;background:
 @media(min-width:680px){.stage{height:355px}.house{min-height:158px}}
 @media(max-width:390px){.wrap{padding-left:10px;padding-right:10px}.houses{gap:7px}.house{padding:10px 5px}.house-emoji{font-size:43px}.house b{font-size:10px}.house small{font-size:8px}}
 
+
+/* REFERENCE-MATCHED ROYAL ARENA UI */
+body{background:radial-gradient(ellipse at 8% 8%,#5b0615 0,transparent 31%),radial-gradient(ellipse at 92% 9%,#6b3108 0,transparent 30%),radial-gradient(ellipse at 50% 65%,#360711 0,transparent 58%),#050407;background-attachment:fixed}
+.wrap{max-width:1100px;padding:12px 12px 24px}
+header{position:relative;min-height:90px;padding:9px 12px;border:1px solid #d5a94e;border-radius:16px;background:linear-gradient(90deg,#100609dd,#09070bdd 50%,#160a06dd);box-shadow:0 0 22px #e9aa3422,inset 0 1px #fff3}
+.brand{font-family:Georgia,serif;font-size:clamp(22px,4vw,36px);letter-spacing:3px;text-align:center;color:#fff1d2;text-shadow:0 2px 2px #000,0 0 14px #f2b94877}
+.brand span{color:#e8bf57}
+.sub{text-align:center;color:#ffe071;font-size:clamp(10px,2vw,16px);letter-spacing:4px;font-weight:900}
+header:before,header:after{content:"🐉";position:absolute;top:8px;font-size:clamp(42px,9vw,90px);opacity:.78;filter:drop-shadow(0 0 12px #d91c29);pointer-events:none}
+header:before{left:4px;transform:scaleX(-1)}header:after{right:4px;filter:sepia(1) saturate(3) drop-shadow(0 0 12px #e7a32c)}
+.wallet{display:none}
+.hero{padding:3px 8px 10px}
+.hero .eyebrow{font-size:0}
+.hero h1{font-family:Georgia,serif;font-size:0;margin:0}
+.hero p{font-size:0}
+.stats{display:none}
+.stagehead{justify-content:center;margin:12px 2px 8px}
+.stagehead h2{font-family:Georgia,serif;font-size:clamp(18px,4vw,27px);letter-spacing:2px;color:#ffe4a1;text-shadow:0 0 12px #e8a72c}
+.stagehead span{display:none}
+.round-code-strip{justify-content:center}
+.stage{height:220px;border:2px solid #e7b84e;border-radius:22px;background:radial-gradient(ellipse at 50% 55%,#3e0710 0,#14070c 55%,#030305 100%);box-shadow:0 0 0 4px #30040b,0 0 25px #ed243d55,inset 0 0 45px #000}
+.stage:before{background:linear-gradient(90deg,#e51e35 0%,transparent 30%,transparent 70%,#f0a22b 100%);opacity:.2}
+.stage:after{content:"";position:absolute;inset:7px;border:1px solid #ffd36d88;border-radius:15px;pointer-events:none}
+.stagetop{color:#ffe6a5}
+.glow{background:#e5213655}
+.fly{top:52%}
+.crest{height:62px;font-size:55px}
+.flyname{font-family:Georgia,serif;color:#ffe3a0;font-size:clamp(22px,5vw,34px);text-shadow:0 0 14px #f6b642}
+.num{color:#ffdc78}
+.housecode{margin-top:5px}
+.rail{bottom:35px;background:linear-gradient(90deg,transparent,#f0c75a,#ed1e37,#f0c75a,transparent)}
+.dots{bottom:10px}
+.timerbar{justify-content:center;text-align:center;min-height:82px;border:2px solid #d9a943;border-radius:12px;background:linear-gradient(90deg,#16070b,#050406 50%,#19090b);box-shadow:0 0 18px #e22b3d44}
+.timerbar>div:first-child{text-align:center}
+.timerbar strong{font-size:clamp(34px,8vw,55px);color:#ffe2a0;text-shadow:0 0 18px #f5a92e}
+.timerbar .hint{display:none}
+.houses{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;padding:9px;border:2px solid #9f2731;border-radius:15px;background:linear-gradient(145deg,#19080c,#070609);box-shadow:0 0 20px #ed263b22}
+.house{min-height:128px;padding:8px 4px;border:2px solid #b98640;border-radius:12px;background:radial-gradient(ellipse at 50% 35%,#62300e,#1a0b0d 72%);box-shadow:inset 0 0 16px #000b,0 0 9px #f3b74722}
+.house:nth-child(3n+1){border-color:#e44b34;background:radial-gradient(ellipse at 50% 35%,#79151c,#1a080d 72%)}
+.house:nth-child(3n+2){border-color:#d9a84a}
+.house:nth-child(3n){border-color:#497ddc;background:radial-gradient(ellipse at 50% 35%,#102d68,#090a16 72%)}
+.house:before{inset:3px;border-color:#ffe4a633}
+.ico{min-height:72px;margin-bottom:2px;background:radial-gradient(ellipse,#ffd06c22,transparent 72%)}
+.house-emoji{font-size:clamp(36px,7vw,58px);filter:drop-shadow(0 3px 6px #000) drop-shadow(0 0 10px #f3bd55aa)}
+.house b{font-family:Georgia,serif;font-size:clamp(10px,2vw,15px);letter-spacing:.5px;color:#fff}
+.house small{font-size:clamp(8px,1.6vw,11px);line-height:1.3;color:#ffdf55;font-weight:900}
+.house em{display:none}
+.house.selected{border-color:#fff0a0;box-shadow:0 0 0 2px #f6cf6b,0 0 22px #ffcf55aa}
+.controls{margin-top:10px}
+.field{border-color:#805b30;background:#10090d}
+.btn{border:1px solid #ffd16b;border-radius:8px;background:linear-gradient(90deg,#7d0717,#e51d36,#7c101c);box-shadow:0 0 15px #f0283e66;font-size:13px}
+.result{border:2px solid #e2ad48;border-radius:14px;background:radial-gradient(ellipse at 50% 10%,#6b101a,#100609 70%);box-shadow:0 0 20px #e41e3844,inset 0 0 24px #000}
+.result .eyebrow{font-family:Georgia,serif;font-size:16px;letter-spacing:3px}
+.winner{font-family:Georgia,serif;font-size:clamp(28px,6vw,48px);color:#ffdc58;text-shadow:0 0 16px #ff8c20}
+.result h3{color:#ffe5a5}
+.resultcode{background:#080609;border-color:#d8a94d}
+.sectionhead{margin-top:16px}
+.sectionhead h2{font-family:Georgia,serif}
+.chip{border-color:#a56e35;background:#17090d;color:#ffe4a0}
+.footer{letter-spacing:4px;color:#e7b95e}
+body:after{content:"";display:block;position:fixed;inset:0;pointer-events:none;opacity:.12;background:repeating-linear-gradient(115deg,transparent 0 48px,#f8c65b 49px,transparent 50px 100px);mix-blend-mode:screen;z-index:-1}
+@media(max-width:420px){header{min-height:75px}.houses{gap:6px;padding:6px}.house{min-height:112px}.ico{min-height:58px}.house-emoji{font-size:39px}.stage{height:195px}}
+@media(min-width:700px){.houses{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.house{min-height:165px}.ico{min-height:100px}.house-emoji{font-size:68px}.stage{height:260px}}
+
 </style></head><body><main class="wrap">
-<header><div><div class="brand">NEXZORA <span>ARENA</span></div><div class="sub">12 ROYAL HOUSES</div></div><div class="wallet"><small>VIRTUAL WALLET</small><b id="wallet">10,000 NC</b></div></header>
+<header><div><div class="brand">♛ NEXZORA ♛</div><div class="sub">12 ROYAL HOUSES</div></div><div class="wallet"><small>VIRTUAL WALLET</small><b id="wallet">10,000 NC</b></div></header>
 <section class="hero"><div class="eyebrow">THE STRATEGY CHALLENGE</div><h1>12 <em>ROYAL</em> HOUSES</h1><p>Study the house powers. Read the signal. Choose wisely.</p></section>
 <section class="stats"><div class="stat"><small>ROUND</small><b id="round">#001</b></div><div class="stat"><small>HOUSES</small><b>12</b></div><div class="stat"><small>STATUS</small><b id="status">OPEN</b></div></section>
-<div class="stagehead"><h2>ROYAL HOUSE RUN</h2><span>Fast house showcase</span></div>
+<div class="stagehead"><h2>♛ ROUND INTELLIGENCE ♛</h2><span>Fast house showcase</span></div>
 <div class="round-code-strip" id="roundCodeStrip" aria-label="Recent winning house codes"><span class="round-code-empty">ROUND CODES · WAITING FOR FIRST RESULT</span></div>
 <section class="stage"><div class="stagetop"><span>NEXZORA LIVE ARENA</span><span id="stageRound">ROUND #001</span></div><div class="glow"></div><div class="fly" id="fly"><div class="crest" id="flyEmoji"></div><div class="flyname" id="flyName">PHOENIX</div><div class="num" id="flyNum">HOUSE 01 / 12</div><div class="housecode" id="flyCode">NX-PHX-001</div></div><div class="rail"></div><div class="dots" id="dots"></div></section>
 <section class="timerbar"><div><small>ROUND ENDS IN</small><strong id="timer">02:00</strong></div><div class="hint">Select one house<br>before countdown ends</div></section><section class="result" id="result"><div class="eyebrow">ROUND RESULT</div><div class="winner" id="winner">THE ROYAL CROWN AWAITS</div><div class="resultcode" id="resultCode">AWAITING HOUSE CODE</div><h3 id="outcome">ROUND IN PROGRESS</h3><p id="resultText">The winning house will be revealed here when the 02:00 countdown ends.</p><button class="btn" id="next">START NEXT ROUND</button></section>
-<div class="sectionhead"><h2>CHOOSE YOUR HOUSE</h2><span>Tap one card</span></div><section class="houses" id="houses"></section>
+<div class="sectionhead"><h2>♛ THE 12 ROYAL HOUSES ♛</h2><span>Tap one card</span></div><section class="houses" id="houses"></section>
 <section class="controls"><div class="field"><label>VIRTUAL PLAY POINTS</label><select id="stake"><option value="100">100 NC</option><option value="250">250 NC</option><option value="500" selected>500 NC</option><option value="1000">1,000 NC</option></select></div><div class="field"><label>YOUR SELECTION</label><select id="selection" disabled><option>No house selected</option></select></div></section>
 <button class="btn" id="confirm">CONFIRM HOUSE</button><p class="note">Virtual strategy demo only. Winner is calculated from the public house attributes and round signal. No cash deposits, withdrawals, wagers or cash prizes.</p>
 
 <section><div class="sectionhead"><h2>RECENT RESULTS</h2><span>Round history</span></div><div class="chips" id="history"><span class="chip">No results yet</span></div></section>
-<footer class="footer">NEXZORA TECHNOLOGIES · VERSION 1.0<br>Virtual entertainment only · Demo scoring rules are visible in-game</footer></main><div class="toast" id="toast"></div>
+<footer class="footer">N E X Z O R A　·　RULE THE ARENA</footer><div class="stats" style="display:grid;grid-template-columns:repeat(3,1fr);margin-top:12px"><div class="stat"><small>STATUS</small><b style="color:#18ed58">▮ LIVE</b></div><div class="stat"><small>TOTAL ROUNDS</small><b id="totalRounds">000</b></div><div class="stat"><small>TOP HOUSE</small><b id="topHouse">—</b></div></div></main><div class="toast" id="toast"></div>
 <script>
-const H=[["PHOENIX","🔥","NX-PHX-001","FIRE",9,8,5],["DRAGON","🐉","NX-DRG-002","FIRE",10,5,9],["TITAN","⚔️","NX-TTN-003","EARTH",9,3,10],["SHADOW","🌑","NX-SHD-004","DARK",6,10,7],["EAGLE","🦅","NX-EGL-005","AIR",7,10,5],["PANTHER","🐆","NX-PNT-006","DARK",8,9,6],["THUNDER","⚡","NX-THD-007","AIR",10,9,4],["VIPER","🐍","NX-VPR-008","EARTH",7,8,6],["FALCON","🦅","NX-FLC-009","AIR",8,9,6],["ROYAL","👑","NX-RYL-010","LIGHT",8,6,9],["INFERNO","🌋","NX-INF-011","FIRE",10,7,6],["LEGEND","💎","NX-LGD-012","LIGHT",9,8,8]].map((x,i)=>({id:i,name:x[0],emoji:x[1],code:x[2],element:x[3],power:x[4],speed:x[5],defense:x[6]}))
+const H=[["PHOENIX","🔥","NX-PHX-001","FIRE",9,8,5,"FIRE"],["DRAGON","🐉","NX-DRG-002","POWER",10,5,9,"POWER"],["TITAN","⚔️","NX-TTN-003","STRENGTH",9,3,10,"STRENGTH"],["SHADOW","🌑","NX-SHD-004","STEALTH",6,10,7,"STEALTH"],["EAGLE","🦅","NX-EGL-005","SPEED",7,10,5,"SPEED"],["PANTHER","🐆","NX-PNT-006","AGILITY",8,9,6,"AGILITY"],["THUNDER","⚡","NX-THD-007","ENERGY",10,9,4,"ENERGY"],["VIPER","🐍","NX-VPR-008","STRATEGY",7,8,6,"STRATEGY"],["FALCON","🦅","NX-FLC-009","FOCUS",8,9,6,"FOCUS"],["ROYAL","👑","NX-RYL-010","PRESTIGE",8,6,9,"PRESTIGE"],["INFERNO","🌋","NX-INF-011","DESTRUCTION",10,7,6,"DESTRUCTION"],["LEGEND","🏆","NX-LGD-012","VICTORY",9,8,8,"VICTORY"]].map((x,i)=>({id:i,name:x[0],emoji:x[1],code:x[2],element:x[3],power:x[4],speed:x[5],defense:x[6],tagline:x[7]}))
 const S=[{element:"FIRE",target:[9,8,5]},{element:"AIR",target:[7,10,5]},{element:"EARTH",target:[7,4,10]},{element:"DARK",target:[7,9,7]},{element:"LIGHT",target:[9,7,8]}];
 let balance=10000,round=1,selected=null,locked=false,played=false,remaining=120,signal=0,carousel=0,history=[],tick=null,spin=null;const $=id=>document.getElementById(id);
 function notify(t){$("toast").textContent=t;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2100)}
 function wallet(){$("wallet").textContent=balance.toLocaleString("en-IN")+" NC"}function timer(){$("timer").textContent=String(Math.floor(remaining/60)).padStart(2,"0")+":"+String(remaining%60).padStart(2,"0")}
-function render(){$("houses").innerHTML=H.map(h=>'<button class="house '+(selected===h.id?'selected':'')+'" data-id="'+h.id+'"><span class="check">✓</span><div class="ico"><span class="house-emoji">'+h.emoji+'</span></div><b>'+h.name+'</b><small>'+h.element+' · PWR <em>'+h.power+'</em><br>SPD '+h.speed+' · DEF '+h.defense+'</small></button>').join("");document.querySelectorAll(".house").forEach(b=>b.addEventListener("click",()=>{if(locked||played)return;selected=Number(b.dataset.id);$("selection").innerHTML="<option>"+H[selected].name+"</option>";render()}))}
+function render(){$("houses").innerHTML=H.map(h=>'<button class="house '+(selected===h.id?'selected':'')+'" data-id="'+h.id+'"><span class="check">✓</span><div class="ico"><span class="house-emoji">'+h.emoji+'</span></div><b>'+h.name+'</b><small>'+h.tagline+'</small></button>').join("");document.querySelectorAll(".house").forEach(b=>b.addEventListener("click",()=>{if(locked||played)return;selected=Number(b.dataset.id);$("selection").innerHTML="<option>"+H[selected].name+"</option>";render()}))}
 function showNext(){const h=H[carousel];$("flyEmoji").textContent=h.emoji;$("flyName").textContent=h.name;$("flyNum").textContent="HOUSE "+String(carousel+1).padStart(2,"0")+" / 12";$("flyCode").textContent=h.code;$("dots").innerHTML=H.map((x,i)=>'<i class="'+(i===carousel?'on':'')+'"></i>').join("");$("fly").classList.remove("pop");void $("fly").offsetWidth;$("fly").classList.add("pop")}
 function winnerId(){const sig=S[signal];let best=-Infinity,id=0;H.forEach(h=>{const score=(h.element===sig.element?30:0)+(100-(Math.abs(h.power-sig.target[0])+Math.abs(h.speed-sig.target[1])+Math.abs(h.defense-sig.target[2]))*4);if(score>best){best=score;id=h.id}});return id}
-function finish(){if(remaining>0)return;clearInterval(tick);clearInterval(spin);locked=true;$("status").textContent="RESULT";$("confirm").disabled=true;const win=winnerId(),w=H[win];$("winner").textContent="✦ "+w.emoji+" · "+w.name;$("resultCode").textContent=w.code+"  /  ROUND "+String(round).padStart(3,"0");if(played&&selected===win){const reward=Number($("stake").value)*2;balance+=reward;$("outcome").textContent="CORRECT PICK · +"+reward.toLocaleString("en-IN")+" NC";$("resultText").textContent="You matched the winning house. Demo reward includes your virtual play points."}else{$("outcome").textContent=played?"NOT THIS ROUND":"ROUND COMPLETE";$("resultText").textContent=played?"Your house was "+H[selected].name+". Study the public attributes for next round.":"You did not confirm a house this round. Choose before countdown ends next time."}wallet();history.unshift("#"+String(round).padStart(3,"0")+" · "+w.name+" · "+w.code);$("roundCodeStrip").innerHTML=history.slice(0,12).map((x,i)=>{const p=x.split(" · ");return '<span class="round-code-chip '+(i===0?"latest":"")+'"><small>ROUND '+p[0].replace("#","")+'</small>'+p[2]+'</span>'}).join("");$("history").innerHTML=history.slice(0,6).map(x=>'<span class="chip">'+x+"</span>").join("");$("result").classList.add("show")}
+function finish(){if(remaining>0)return;clearInterval(tick);clearInterval(spin);locked=true;$("status").textContent="RESULT";$("confirm").disabled=true;const win=winnerId(),w=H[win];$("winner").textContent="✦ "+w.emoji+" · "+w.name;$("resultCode").textContent=w.code+"  /  ROUND "+String(round).padStart(3,"0");if(played&&selected===win){const reward=Number($("stake").value)*2;balance+=reward;$("outcome").textContent="CORRECT PICK · +"+reward.toLocaleString("en-IN")+" NC";$("resultText").textContent="You matched the winning house. Demo reward includes your virtual play points."}else{$("outcome").textContent=played?"NOT THIS ROUND":"ROUND COMPLETE";$("resultText").textContent=played?"Your house was "+H[selected].name+". Study the public attributes for next round.":"You did not confirm a house this round. Choose before countdown ends next time."}wallet();if($("totalRounds"))$("totalRounds").textContent=String(round).padStart(3,"0");if($("topHouse"))$("topHouse").textContent=w.name;history.unshift("#"+String(round).padStart(3,"0")+" · "+w.name+" · "+w.code);$("roundCodeStrip").innerHTML=history.slice(0,12).map((x,i)=>{const p=x.split(" · ");return '<span class="round-code-chip '+(i===0?"latest":"")+'"><small>ROUND '+p[0].replace("#","")+'</small>'+p[2]+'</span>'}).join("");$("history").innerHTML=history.slice(0,6).map(x=>'<span class="chip">'+x+"</span>").join("");$("result").classList.add("show")}
 $("confirm").addEventListener("click",()=>{if(locked)return;if(selected===null){notify("Pehle ek house select karo.");return}const points=Number($("stake").value);if(points>balance){notify("Wallet mein enough NC nahi hain.");return}balance-=points;wallet();played=true;locked=true;$("confirm").disabled=true;$("confirm").textContent="HOUSE LOCKED FOR THIS ROUND";$("status").textContent="LOCKED";notify(H[selected].name+" selected · "+points+" NC")});
 $("next").addEventListener("click",()=>{clearInterval(tick);clearInterval(spin);round++;signal=(round-1)%S.length;selected=null;played=false;locked=false;remaining=120;carousel=0;$("round").textContent="#"+String(round).padStart(3,"0");$("stageRound").textContent="ROUND #"+String(round).padStart(3,"0");$("status").textContent="OPEN";$("selection").innerHTML="<option>No house selected</option>";$("confirm").disabled=false;$("confirm").textContent="CONFIRM HOUSE";$("result").classList.remove("show");$("winner").textContent="THE ROYAL CROWN AWAITS";$("resultCode").textContent="AWAITING HOUSE CODE";$("outcome").textContent="ROUND IN PROGRESS";$("resultText").textContent="The winning house will be revealed here when the 02:00 countdown ends.";render();showNext();timer();tick=setInterval(()=>{if(remaining>0){remaining--;timer()}if(remaining===0)finish()},1000);spin=setInterval(showNext,430)});
 render();wallet();timer();showNext();tick=setInterval(()=>{if(remaining>0){remaining--;timer()}if(remaining===0)finish()},1000);spin=setInterval(showNext,430);
